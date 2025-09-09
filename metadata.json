@@ -1,0 +1,14 @@
+{
+  "name": "MeeGooBoo",
+  "symbol": "MGB",
+  "description": "This is my custom token on Solana!",
+  "image": "https://github.com/MeeGooBoo/2025/blob/main/static/imgs/logo.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://github.com/MeeGooBoo/2025/blob/main/static/imgs/logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
